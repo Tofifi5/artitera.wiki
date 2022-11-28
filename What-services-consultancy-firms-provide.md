@@ -23,4 +23,4 @@ Applying to a consulting company provides several advantages at once:
 - As a rule, consultants are constantly improving their professional level, acquire new knowledge and are well oriented in their chosen field. 
 As a result, consulting services give an opportunity to eliminate existing difficulties and effectively develop business without excessive financial investments.
 
-![https://kwork.ru/files/uploaded/b3d/387/0a8/d493a7b/human-resources-pool-customer-care-employees.jpg](https://kwork.ru/files/uploaded/b3d/387/0a8/d493a7b/human-resources-pool-customer-care-employees.jpg)
+![](https://kwork.ru/files/uploaded/b3d/387/0a8/d493a7b/human-resources-pool-customer-care-employees.jpg)
